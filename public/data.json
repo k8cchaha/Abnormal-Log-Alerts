@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "Apple", "category": "Pome" },
+  { "id": 2, "name": "Banana", "category": "Tropical" },
+  { "id": 3, "name": "Cherry", "category": "Stone" }
+]
+

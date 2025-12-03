@@ -1,0 +1,41 @@
+:root {
+  --brand-start: #2563eb; /* blue-600 */
+  --brand-end: #22d3ee;   /* cyan-400 */
+  --brand-text: #0f172a;  /* slate-900 */
+  --chip-bg: rgba(255, 255, 255, 0.65);
+}
+
+.app-header {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: linear-gradient(90deg, var(--brand-start), var(--brand-end));
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.app-header__left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 20px;
+}
+
+.app-header__icon {
+  width: 26px;
+  height: 26px;
+  color: var(--brand-text);
+  background: var(--chip-bg);
+  border-radius: 8px;
+  padding: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.app-header__title {
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  color: var(--brand-text);
+  font-size: 18px;
+}
+
+
